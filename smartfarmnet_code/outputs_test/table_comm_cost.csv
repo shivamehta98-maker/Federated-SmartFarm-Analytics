@@ -1,0 +1,5 @@
+Model,CommCost(MB)
+FedAvg,50.76
+FedProx,48.3
+FedBN,49.1
+Pruned ViT (Proposed),15.5

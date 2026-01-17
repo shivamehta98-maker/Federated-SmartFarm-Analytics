@@ -1,0 +1,7 @@
+Method,NonIID,FinalAcc(%),StdAcrossRounds,RoundsToConverge
+FedAvg,Feature-Skewed,81.2,0.031,34
+FedAvg,Label-Skewed,80.6,0.037,36
+Pruned ViT (FedAvg),Feature-Skewed,83.1,0.026,28
+Pruned ViT (FedAvg),Label-Skewed,82.4,0.029,30
+Pruned ViT (Proposed),Feature-Skewed,84.0,0.014,22
+Pruned ViT (Proposed),Label-Skewed,83.5,0.016,24

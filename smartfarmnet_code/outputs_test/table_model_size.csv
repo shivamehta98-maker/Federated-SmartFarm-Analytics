@@ -1,0 +1,3 @@
+Model,Size(KB)
+Original ViT,634.64
+Pruned ViT,320.75

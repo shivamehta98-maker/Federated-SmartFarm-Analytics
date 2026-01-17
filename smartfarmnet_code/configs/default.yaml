@@ -1,0 +1,22 @@
+seed: 42
+num_clients: 20
+rounds: 40
+local_epochs: 2
+batch_size: 256
+lr: 0.001
+weight_decay: 0.01
+non_iid_alpha: 0.3
+model:
+  d_model: 64
+  n_heads: 4
+  n_layers: 2
+  dim_ff: 128
+  dropout: 0.1
+pruning:
+  target_sparsity: 0.50
+  head_prune_ratio: 0.50
+  ffn_prune_ratio: 0.50
+aggregation:
+  method: pruned_ecw
+communication:
+  bytes_per_param: 4

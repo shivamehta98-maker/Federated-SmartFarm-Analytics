@@ -1,0 +1,6 @@
+Model,Accuracy(%),Precision,Recall,F1,RMSE
+FedAvg,81.0,0.78,0.79,0.78,0.32
+FedProx,82.0,0.79,0.8,0.79,0.31
+FedBN,82.0,0.79,0.8,0.79,0.3
+Pruned ViT (Avg),84.0,0.81,0.82,0.81,0.28
+Pruned ViT (Peak),88.0,0.87,0.86,0.86,0.18
